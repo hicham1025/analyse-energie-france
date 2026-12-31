@@ -14,6 +14,7 @@ Python, DuckDB, SQL, pytest, Power BI (PBIP). Windows.
 ## How to work with me
 - I am learning. Explain your plan and wait for my approval.
 - One GitHub issue at a time, on its own branch.
+- Tell me when I should create a new branch and explain why. Guide me through creating it myself; do not create branches for me.
 - Small changes. Explain every SQL query and DAX measure in plain words.
 - Leave SQL and DAX for me to write first, then review them.
 - Run the tests before saying a task is done.
